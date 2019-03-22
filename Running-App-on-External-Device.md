@@ -1,0 +1,1 @@
+[How to run the app on your device...](https://docs.google.com/document/d/1-L2Y4zziiYJiuwGjwCrVVqcalWWZyWLkCVMhPsDvgDI/edit?usp=sharing)
